@@ -63,14 +63,14 @@
      },
      {
       "id": "wrap-narrow",
-      "text": "Mittelstandsmandate verbinden Finanzen, Betrieb und Technologie in der Schweiz.",
+      "text": "Projektsteuerung verbindet Planung, Betrieb und Technologie in der Region.",
       "fontSize": 10.5,
       "weight": "regular",
       "usableWidthPt": 120.0
      },
      {
       "id": "wrap-bold",
-      "text": "Bei CENVION führte ich GenAI mit Claude in Portfolioanalyse und Reporting ein.",
+      "text": "Das Team führte neue GenAI-Werkzeuge in Portfolioanalyse und im Reporting ein.",
       "fontSize": 11.0,
       "weight": "bold",
       "usableWidthPt": 200.0
@@ -125,7 +125,7 @@
      },
      {
       "id": "serif-body",
-      "text": "Für sieben Speicher modellierte ich IRR, NPV und DSCR; die Analysen stützten Pakete institutioneller Investoren.",
+      "text": "Für fünf Standorte wurden IRR, NPV und DSCR berechnet; die Ergebnisse stützten die internen Planungsentscheide.",
       "fontSize": 10.0,
       "weight": "regular",
       "usableWidthPt": 180.0
